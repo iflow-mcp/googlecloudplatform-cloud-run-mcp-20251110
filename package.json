@@ -1,5 +1,5 @@
 {
-  "name": "@google-cloud/cloud-run-mcp",
+  "name": "@iflow-mcp/cloud-run-mcp",
   "version": "1.5.0",
   "type": "module",
   "description": "Cloud Run MCP deployment tool",
